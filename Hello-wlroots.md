@@ -3,7 +3,7 @@ on GitHub: [Wayland
 McWayface](https://github.com/phoenixdevelops/mcwayface). Each article
 in this series will be presented as a breakdown of a single commit
 between zero and a fully functional Wayland compositor. The commit for
-this article is [2dcd101](). I'm only going to explain the important
+this article is [2dcd101](https://github.com/phoenixdevelops/mcwayface/commit/2dcd101741fb7646261fab7805d77767f2f8be1c). I'm only going to explain the important
 parts - I suggest you review the entire commit separately.
 
 Let's get started. First, I'm going to define a struct for holding our
