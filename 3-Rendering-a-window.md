@@ -1,4 +1,4 @@
-The commit that this article dissects is [TODO]().
+The commit that this article dissects is [def9b1b6](https://github.com/phoenixdevelops/mcwayface/commit/def9b1b6b8cb4261d2ebaae2b401f21c10fb1a95).
 
 The first thing we have to do in order to render windows is establish
 the **compositor**. The `wl_compositor` global is used by
