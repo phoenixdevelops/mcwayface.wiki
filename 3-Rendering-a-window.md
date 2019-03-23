@@ -285,7 +285,7 @@ We're done! Run mcwayface now, then the following command:
 
 To see the following image:
 
-[screenshot](https://github.com/phoenixdevelops/mcwayface/raw/master/screenshot-23-03-2019_4.png)
+![screenshot](https://github.com/phoenixdevelops/mcwayface/raw/master/screenshot-23-03-2019_4.png)
 
 Run any other clients you like - many of them will work!
 
